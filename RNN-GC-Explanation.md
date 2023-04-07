@@ -12,7 +12,7 @@ However, it seemed fairly natural for one to re-implement the whole group classi
 
 ## RNN 
 
-Now, the sequences are embedded using the `torch.nn.Embedding` layer, letter by letter. (We are thinking of each amino acid letter as a word in a sequence). So this would be an example embedding:
+Now, the sequences are embedded using the `torch.nn.Embedding` layer, letter by letter. (We are thinking of each amino-acid-letter as a word in a sentence). So this could be a plausible embedding (based on the learned weights inside the `Embedding`):
 
 |AA Position: |  1  |  2 |  3   |  4 |  5   |  6  |   7  |  8 |  9 | 10 | 11 | 12  |...|
 |-------------|-----|----|------|----|------|-----|------|----|----|----|----|-----|---|
