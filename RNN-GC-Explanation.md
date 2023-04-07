@@ -8,7 +8,7 @@ Currently, the group classifier is implemented with a simple MLP, as shown in th
 
 ## Motivation
 
-It seemed fairly natural for one to re-implement the whole group classifier with an RNN, especially as a toy example of what could be done for the neural network portion of DeepKS. 
+It seemed fairly natural for one to re-implement the whole group classifier with an RNN, especially as a toy example of what could be done for the main, complex, neural network portion of DeepKS. 
 
 ## RNN 
 
