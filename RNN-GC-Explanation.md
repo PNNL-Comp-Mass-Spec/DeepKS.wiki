@@ -25,7 +25,7 @@ Now, the sequences are embedded using the `torch.nn.Embedding` layer, letter by 
 
 To run this, it's probably not necessary to go through docker. Just clone the repository and `pip install -r requirements.txt`. This does not include `torch`, as each system may need a different version. If you don't already have it, install `torch` from here: https://pytorch.org/get-started/locally/.
 
-To run the LSTM model, _**first `git switch` to the `dev` branch.**_ Then use `python -m DeepKS.models.RNN-GC`. To change device (if you have CUDA), you can do so on the first line of the `main` function in DeepKS/models/RNN-GC.py. The model with be trained, validated, and tested from there. A model summary will also be generated. (Note that the output shape of the LSTM is nonsensical since the model summary generator doesn't understand its multiple types of outputs)
+To run the LSTM model, _**first switch to the development branch (`git switch dev`).**_ Then use `python -m DeepKS.models.RNN-GC`. To change device (if you have CUDA), you can do so on the first line of the `main` function in DeepKS/models/RNN-GC.py. The model with be trained, validated, and tested from there. A model summary will also be generated. (Note that the output shape of the LSTM is nonsensical since the model summary generator doesn't understand LSTMs' multiple types of outputs)
 
-The code in the file should be clear to follow. There are several helper functions and the definition of the NN model. The core training and testing functionality arise from `DeepKS/tools/NNInterface.py`.
+The code in the file should be clear to follow. It consists of several helper functions and the definition of the NN model. The core training and testing functionality arise from `DeepKS/tools/NNInterface.py`.
  
